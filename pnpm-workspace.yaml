@@ -21,7 +21,7 @@ catalog:
   '@fontsource/barlow-condensed': 5.3.1
   '@fontsource-variable/manrope': 5.3.2
   # Tooling and types
-  typescript: 5.9.3
+  typescript: 6.0.3
   vitest: 4.0.18
   prettier: 3.10.2
   '@playwright/test': 1.66.0
